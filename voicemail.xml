@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="Polly.Joanna">Hi, you have reached Hydra Clean Roof and Gutter Cleaning. We are sorry we missed you. Please leave your name, your callback number, and what you need help with after the beep. We will text you right back!</Say>
+  <Record maxLength="120" transcribe="true" timeout="5"/>
+  <Say voice="Polly.Joanna">Thank you! Talk soon.</Say>
+</Response>
